@@ -1,4 +1,4 @@
-# CSC2042S 2025 Assignment 3: Logistic Regression News Classification
+# Logistic Regression; News Classification
 
 ## Project Structure
 A3_notebook.ipynb - Jupyter notebook with complete implementation
